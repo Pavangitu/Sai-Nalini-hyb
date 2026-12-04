@@ -1,0 +1,19 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Raw unoptimized source media (web-ready assets are in public/media/)
+/dimple/
+/*.MTS
+/*.mts
+/*.ARW
+/*.arw
+/*.JPG
+/*.jpg
+/*.jpeg
+/*.mp4

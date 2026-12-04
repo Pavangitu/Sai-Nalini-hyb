@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Sai Nalini Panda",
+  "description": "A rose-gold and blush digital friendship scrapbook and expandable 100+ photo & video memories gallery celebrating Sai Nalini Panda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

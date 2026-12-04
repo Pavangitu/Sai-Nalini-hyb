@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-gold: #B76E79;
+  --color-rose-gold-light: #E8B4B8;
+  --color-champagne-gold: #C99A5B;
+  --color-champagne-tint: #F7E7CE;
+  --color-blush-pink: #F6DCDF;
+  --color-blush-soft: #FFECEE;
+  --color-success: #2E7D32;
+  --color-warning: #B5884B;
+  --color-error: #BA1A1A;
+  --color-light-primary: #803041;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9E4758;
+  --color-light-on-primary-container: #FFD6DB;
+  --color-light-secondary: #7D571E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDC985;
+  --color-light-on-secondary-container: #78521A;
+  --color-light-tertiary: #674145;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #82585C;
+  --color-light-on-tertiary-container: #FFD6D9;
+  --color-light-background: #FDF8F6;
+  --color-light-on-background: #1C1B1A;
+  --color-light-surface: #FDF8F6;
+  --color-light-surface-dim: #DDD9D7;
+  --color-light-surface-bright: #FDF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3F1;
+  --color-light-surface-container: #F2EDEB;
+  --color-light-surface-container-high: #ECE7E5;
+  --color-light-surface-container-highest: #E6E1E0;
+  --color-light-on-surface: #1C1B1A;
+  --color-light-surface-variant: #F6DCDF;
+  --color-light-on-surface-variant: #544244;
+  --color-light-outline: #877274;
+  --color-light-outline-variant: #D9C1C3;
+  --color-light-inverse-surface: #32302F;
+  --color-light-inverse-on-surface: #F5F0EE;
+  --color-light-inverse-primary: #FFB2BD;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --font-display: "Cormorant Infant", Georgia, serif;
+  --font-headline: "Cormorant Infant", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-handwritten: "Caveat", cursive, sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-display-md: 40px;
+  --text-display-md--line-height: 46px;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 600;
+
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 34px;
+  --text-display-md-mobile--letter-spacing: 0px;
+  --text-display-md-mobile--font-weight: 600;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 38px;
+  --text-headline-lg--letter-spacing: 0px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 24px;
+  --text-headline-lg-mobile--line-height: 30px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 700;
+
+  --text-handwritten-lg: 24px;
+  --text-handwritten-lg--line-height: 28px;
+  --text-handwritten-lg--letter-spacing: 0px;
+  --text-handwritten-lg--font-weight: 600;
+
+  --text-handwritten-md: 18px;
+  --text-handwritten-md--line-height: 22px;
+  --text-handwritten-md--letter-spacing: 0px;
+  --text-handwritten-md--font-weight: 500;
+
+  --transition-duration-state-change: 180ms;
+  --transition-duration-photo-hover: 320ms;
+  --transition-duration-surface-enter: 280ms;
+  --transition-duration-surface-exit: 180ms;
+
+  --ease-state-change: ease-out;
+  --ease-photo-hover: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-card {
+  animation: fadeUp 0.45s cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes petalFloat {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(0.8) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-44px) scale(1.25) rotate(18deg);
+  }
+}
+
+.celebration-spark {
+  animation: petalFloat 1.2s ease-out forwards;
+}
+
+@keyframes float3D {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  33% {
+    transform: translate3d(10px, -18px, 24px) rotateX(18deg) rotateY(-22deg) rotateZ(8deg);
+  }
+  66% {
+    transform: translate3d(-12px, -8px, -16px) rotateX(-14deg) rotateY(24deg) rotateZ(-6deg);
+  }
+}
+
+.animate-float-3d {
+  animation: float3D 7s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-card,
+  .celebration-spark,
+  .animate-float-3d {
+    animation: none;
+  }
+}
+
+dialog::backdrop {
+  background: rgba(28, 27, 26, 0.72);
+}
+
+/* Hide scrollbars cleanly for mobile horizontal category tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
